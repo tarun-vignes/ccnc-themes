@@ -1,0 +1,24 @@
+{
+  "id": "hellfire-motorsport",
+  "name": "Hellfire Motorsport",
+  "author": "tarun-vignes",
+  "github": "tarun-vignes",
+  "version": "1.0",
+  "description": "Black metallic honeycomb with red and orange illumination.",
+  "brands": ["hyundai", "kia"],
+  "light": false,
+  "colors": {
+    "background": ["#090303", "#190707", "#120707", "#050304"],
+    "glow1": "#20B91009",
+    "glow2": "#18F14B0B",
+    "shade": "#A0000000",
+    "card": "#C0100808",
+    "subtext": "#D6CBC7",
+    "accent": "#FF4020"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "font": null
+}
