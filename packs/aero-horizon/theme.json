@@ -1,0 +1,24 @@
+{
+  "id": "aero-horizon",
+  "name": "Aero Horizon",
+  "author": "tarun-vignes",
+  "github": "tarun-vignes",
+  "version": "1.0",
+  "description": "Sunny green hills, glass skyline and bright aero colors.",
+  "brands": ["hyundai", "kia"],
+  "light": true,
+  "colors": {
+    "background": ["#38A9ED", "#A4E5FF", "#AEE6DB", "#68C92D"],
+    "glow1": "#28FFFFFF",
+    "glow2": "#20DDF9FF",
+    "shade": "#1A32635A",
+    "card": "#E8F2FFFA",
+    "subtext": "#23485D",
+    "accent": "#176AA5"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "font": null
+}
