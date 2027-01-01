@@ -1,0 +1,11 @@
+# Hellfire Racing — prototype and licence proposal
+
+Status: experimental, not production-ready and not licensed for distribution. This development work is separate from every ccNC theme pack.
+
+The user states that the specimen was requested from ChatGPT using a Dodge Hellcat instrument cluster as a reference. The user supplied a shared conversation link, but it redirected to a login page in the available browser and its contents have not been reviewed. Whether the specimen incorporates an existing font or outlines is therefore unknown.
+
+The experimental build converts uppercase letters and numerals from the user's `Hellfire_Geometry_Codex.zip` geometry, extracted from `Hellfire_Racing_Final.pdf`. Lowercase glyphs were traced from the supplied raster reference and have shallow trace kinks softened; further type-design review is needed. Punctuation was independently constructed, including hand-drawn curves for @ and &. Some specimen punctuation is embedded NanumSquareB text, which is not included in this font. Rights and provenance of both vector and raster artwork require verification before distributing a derivative; this font is not accurately described as wholly independently drawn. No Dodge or Serpentine font files were used. Originality against other typefaces has not been independently established. FontTools, Pillow and Skia PathOps are build tools, not bundled into the generated font.
+
+The owner may choose SIL Open Font License 1.1 for original font work, subject to confirming the rights to all contributions. OFL permits use, modification, and redistribution under its terms, including carrying the licence with the font; it has conditions on reserved names and selling the font by itself. No licence has been selected or applied yet. Approval is needed before publishing or distributing a licensed font.
+
+The generated TTF, OTF and glyph sheet are prototypes for local inspection. They are not yet faithful to the approved specimen: several complex symbols, joints, proportions, side bearings, and small-size rendering need individual refinement. Kerning is preliminary. The font is not tested in ccNC or on a head unit; no production release, multilingual coverage assessment, or complete design review is claimed. Font packaging and upstream submission are on hold.
